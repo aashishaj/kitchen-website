@@ -4,7 +4,7 @@ Last reviewed 16 December 2026. Start here whether you are a developer, Claude o
 
 ## Start here
 
-**The active site lives in `app/` on the `kitchen-illustrated` branch of [aashishaj/kitchen-website](https://github.com/aashishaj/kitchen-website).** Run commands from the directory containing this file and `package.json`. Check `git status -sb` and `git remote -v` before editing. Keep other people's uncommitted work intact.
+**The illustrated site lives in `app/` on [main](https://github.com/aashishaj/kitchen-website/tree/main).** Start new work from the latest `main`. The `kitchen-illustrated` branch preserves the original import. Run commands from the directory containing this file and `package.json`. Check `git status -sb` and `git remote -v` before editing. Keep other people's uncommitted work intact.
 
 Two generations of the website share this branch. The older static site is under `site/`. The inherited `netlify.toml` publishes that directory and the old `.claude/launch.json` serves it with Python. Those previews will show the wrong design. Use the npm commands below for the illustrated site. A push to this branch does not switch production to the illustrated app.
 
