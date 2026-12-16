@@ -1,0 +1,1 @@
+Read [CLAUDE.md](CLAUDE.md) first. It is the shared Kitchen handoff for Codex, Claude and human contributors. The illustrated site lives in `app/`. See [README.md](README.md) for local setup. Keep the handoff current and update the parent workspace logs when present.
